@@ -525,6 +525,7 @@ To get command on DSA I solve questions on leetcode.
 | [3501-maximize-active-section-with-trade-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3517-smallest-palindromic-rearrangement-i/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshupriya0510/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/anshupriya0510/LEETCODE/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/anshupriya0510/LEETCODE/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
@@ -792,6 +793,7 @@ To get command on DSA I solve questions on leetcode.
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/anshupriya0510/LEETCODE/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/anshupriya0510/LEETCODE/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshupriya0510/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3614-process-string-with-special-operations-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3614-process-string-with-special-operations-ii/) | Hard |
 | [3653-xor-after-range-multiplication-queries-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3653-xor-after-range-multiplication-queries-i/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/anshupriya0510/LEETCODE/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -819,6 +821,7 @@ To get command on DSA I solve questions on leetcode.
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/anshupriya0510/LEETCODE/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2751-robot-collisions](https://github.com/anshupriya0510/LEETCODE/tree/main/2751-robot-collisions/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anshupriya0510/LEETCODE/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/anshupriya0510/LEETCODE/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
