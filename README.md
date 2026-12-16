@@ -172,6 +172,7 @@ To get command on DSA I solve questions on leetcode.
 | [3727-maximum-alternating-sum-of-squares](https://github.com/anshupriya0510/LEETCODE/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/anshupriya0510/LEETCODE/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3737-count-subarrays-with-majority-element-i/) | Medium |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anshupriya0510/LEETCODE/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3739-count-subarrays-with-majority-element-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3739-count-subarrays-with-majority-element-ii/) | Hard |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3740-minimum-distance-between-three-equal-elements-i/) | Easy |
 | [3741-minimum-distance-between-three-equal-elements-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3741-minimum-distance-between-three-equal-elements-ii/) | Medium |
@@ -775,6 +776,7 @@ To get command on DSA I solve questions on leetcode.
 | [3665-twisted-mirror-path-count](https://github.com/anshupriya0510/LEETCODE/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3700-number-of-zigzag-arrays-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3700-number-of-zigzag-arrays-ii/) | Hard |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/anshupriya0510/LEETCODE/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/anshupriya0510/LEETCODE/tree/main/3751-total-waviness-of-numbers-in-range-i/) | Medium |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/3753-total-waviness-of-numbers-in-range-ii/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/anshupriya0510/LEETCODE/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
