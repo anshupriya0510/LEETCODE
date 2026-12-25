@@ -317,6 +317,7 @@ To get command on DSA I solve questions on leetcode.
 | [0507-perfect-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0507-perfect-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0628-maximum-product-of-three-numbers](https://github.com/anshupriya0510/LEETCODE/tree/main/0628-maximum-product-of-three-numbers/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/anshupriya0510/LEETCODE/tree/main/0836-rectangle-overlap/) | Easy |
 | [0877-stone-game](https://github.com/anshupriya0510/LEETCODE/tree/main/0877-stone-game/) | Medium |
 | [1140-stone-game-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/1140-stone-game-ii/) | Medium |
@@ -570,6 +571,7 @@ To get command on DSA I solve questions on leetcode.
 | ------- | ------- |
 | [0136-single-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0268-missing-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/anshupriya0510/LEETCODE/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/anshupriya0510/LEETCODE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anshupriya0510/LEETCODE/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
@@ -881,6 +883,7 @@ To get command on DSA I solve questions on leetcode.
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/anshupriya0510/LEETCODE/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshupriya0510/LEETCODE/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/anshupriya0510/LEETCODE/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -918,6 +921,7 @@ To get command on DSA I solve questions on leetcode.
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/anshupriya0510/LEETCODE/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anshupriya0510/LEETCODE/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
