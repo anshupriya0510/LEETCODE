@@ -1145,6 +1145,7 @@ To get command on DSA I solve questions on leetcode.
 | [0196-delete-duplicate-emails](https://github.com/anshupriya0510/LEETCODE/tree/main/0196-delete-duplicate-emails/) | Easy |
 | [0197-rising-temperature](https://github.com/anshupriya0510/LEETCODE/tree/main/0197-rising-temperature/) | Easy |
 | [0511-game-play-analysis-i](https://github.com/anshupriya0510/LEETCODE/tree/main/0511-game-play-analysis-i/) | Easy |
+| [0595-big-countries](https://github.com/anshupriya0510/LEETCODE/tree/main/0595-big-countries/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
