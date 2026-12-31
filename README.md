@@ -589,6 +589,7 @@ To get command on DSA I solve questions on leetcode.
 | [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/anshupriya0510/LEETCODE/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/anshupriya0510/LEETCODE/tree/main/1386-cinema-seat-allocation/) | Medium |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/anshupriya0510/LEETCODE/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/anshupriya0510/LEETCODE/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/anshupriya0510/LEETCODE/tree/main/3116-kth-smallest-amount-with-single-denomination-combination/) | Hard |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/anshupriya0510/LEETCODE/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
