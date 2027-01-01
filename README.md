@@ -47,6 +47,7 @@ To get command on DSA I solve questions on leetcode.
 | [0867-transpose-matrix](https://github.com/anshupriya0510/LEETCODE/tree/main/0867-transpose-matrix/) | Easy |
 | [0874-walking-robot-simulation](https://github.com/anshupriya0510/LEETCODE/tree/main/0874-walking-robot-simulation/) | Medium |
 | [0877-stone-game](https://github.com/anshupriya0510/LEETCODE/tree/main/0877-stone-game/) | Medium |
+| [0898-bitwise-ors-of-subarrays](https://github.com/anshupriya0510/LEETCODE/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/anshupriya0510/LEETCODE/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/anshupriya0510/LEETCODE/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1089-duplicate-zeros](https://github.com/anshupriya0510/LEETCODE/tree/main/1089-duplicate-zeros/) | Easy |
@@ -587,6 +588,7 @@ To get command on DSA I solve questions on leetcode.
 | [0191-number-of-1-bits](https://github.com/anshupriya0510/LEETCODE/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0268-missing-number/) | Easy |
 | [0672-bulb-switcher-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/0672-bulb-switcher-ii/) | Medium |
+| [0898-bitwise-ors-of-subarrays](https://github.com/anshupriya0510/LEETCODE/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [1009-complement-of-base-10-integer](https://github.com/anshupriya0510/LEETCODE/tree/main/1009-complement-of-base-10-integer/) | Easy |
 | [1386-cinema-seat-allocation](https://github.com/anshupriya0510/LEETCODE/tree/main/1386-cinema-seat-allocation/) | Medium |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/anshupriya0510/LEETCODE/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
@@ -783,6 +785,7 @@ To get command on DSA I solve questions on leetcode.
 | [0509-fibonacci-number](https://github.com/anshupriya0510/LEETCODE/tree/main/0509-fibonacci-number/) | Easy |
 | [0678-valid-parenthesis-string](https://github.com/anshupriya0510/LEETCODE/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0877-stone-game](https://github.com/anshupriya0510/LEETCODE/tree/main/0877-stone-game/) | Medium |
+| [0898-bitwise-ors-of-subarrays](https://github.com/anshupriya0510/LEETCODE/tree/main/0898-bitwise-ors-of-subarrays/) | Medium |
 | [1140-stone-game-ii](https://github.com/anshupriya0510/LEETCODE/tree/main/1140-stone-game-ii/) | Medium |
 | [1320-minimum-distance-to-type-a-word-using-two-fingers](https://github.com/anshupriya0510/LEETCODE/tree/main/1320-minimum-distance-to-type-a-word-using-two-fingers/) | Hard |
 | [1340-jump-game-v](https://github.com/anshupriya0510/LEETCODE/tree/main/1340-jump-game-v/) | Hard |
